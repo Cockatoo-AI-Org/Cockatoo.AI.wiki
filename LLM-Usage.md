@@ -14,4 +14,5 @@ Use Case :
 * Natural language processing tooling
 
 Others
-LLM Application development : https://betterprogramming.pub/how-to-get-started-developing-large-language-model-applications-38744226a239
+LLM Application development : 
+* https://betterprogramming.pub/how-to-get-started-developing-large-language-model-applications-38744226a239
