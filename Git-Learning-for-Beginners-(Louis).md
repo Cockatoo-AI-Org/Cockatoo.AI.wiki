@@ -23,6 +23,6 @@ git push origin master (git push -u origin master)
 Some Useful Resource:
 * https://w3c.hexschool.com/git/bcce3d47
 * https://backlog.com/git-tutorial/tw/stepup/stepup3_3.html
-* https://learngitbranching.js.org/?locale=zh_TW
-* https://www.conventionalcommits.org/en/v1.0.0/
+* https://learngitbranching.js.org/?locale=zh_TW (recommend!)
+* https://www.conventionalcommits.org/en/v1.0.0/ (recommend!)
 * https://gitbook.tw/
