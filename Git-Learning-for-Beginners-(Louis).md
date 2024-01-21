@@ -10,7 +10,7 @@ git commit -m "MESSAGE HERE"
 
 %% create repose
 
-git remote add origin https://github.com/Louis120913/Homer3_NTU_BOSI.git
+git remote add origin https://github.com/[Org_Name]/[Project_Name].git
 
 git push origin master (git push -u origin master)
 
@@ -20,6 +20,9 @@ git push origin master (git push -u origin master)
 
 %% fetch (?) branch, pull request, merge, rebase
 
-https://w3c.hexschool.com/git/bcce3d47
-
-https://backlog.com/git-tutorial/tw/stepup/stepup3_3.html
+Some Useful Resource:
+* https://w3c.hexschool.com/git/bcce3d47
+* https://backlog.com/git-tutorial/tw/stepup/stepup3_3.html
+* https://learngitbranching.js.org/?locale=zh_TW
+* https://www.conventionalcommits.org/en/v1.0.0/
+* https://gitbook.tw/
